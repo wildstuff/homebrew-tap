@@ -60,8 +60,8 @@ class Wild < Formula
   # and Homebrew derives it from there; a redundant stanza beside a derived
   # value does not merely duplicate, it OUTRANKS — the moment the two
   # disagree, the stale one wins and the formula pins itself.
-  url      "https://github.com/wildstuff/wild/releases/download/v0.5.0-rc.38/wild-0.5.0-rc.38-aarch64-apple-darwin.tar.gz"
-  sha256   "1dc4cd2e19a8faafccbbb92dfcf0b6b4b0c37c0235c7ee3d20b6482aca399878"
+  url      "https://github.com/wildstuff/wild/releases/download/v0.5.0-rc.39/wild-0.5.0-rc.39-aarch64-apple-darwin.tar.gz"
+  sha256   "6fa9b23f1a39a553f0c93bf02b07876a74539adeae6c4bae0eeeff9cc160a2f6"
 
   # Runtime, not build: wild-hostd execs nats-server from PATH unless a
   # bundled/downloaded one is found (ADR-0120 D11 bundles it into the
@@ -94,8 +94,8 @@ class Wild < Formula
   # `scripts/ci/render-brew-formula.py`.
   on_macos do
     on_arm do
-      url      "https://github.com/wildstuff/wild/releases/download/v0.5.0-rc.38/wild-0.5.0-rc.38-aarch64-apple-darwin.tar.gz"
-      sha256   "1dc4cd2e19a8faafccbbb92dfcf0b6b4b0c37c0235c7ee3d20b6482aca399878"
+      url      "https://github.com/wildstuff/wild/releases/download/v0.5.0-rc.39/wild-0.5.0-rc.39-aarch64-apple-darwin.tar.gz"
+      sha256   "6fa9b23f1a39a553f0c93bf02b07876a74539adeae6c4bae0eeeff9cc160a2f6"
     end
     # Intel macOS is NOT a supported target. It left the release matrix on
     # 2026-05-05 — Apple stopped selling Intel Macs in late 2023 and macOS
@@ -119,16 +119,16 @@ class Wild < Formula
 
   on_linux do
     on_intel do
-      url      "https://github.com/wildstuff/wild/releases/download/v0.5.0-rc.38/wild-0.5.0-rc.38-x86_64-unknown-linux-gnu.tar.gz"
-      sha256   "ecc7b1517e40e50724e905482809894434c14294673352433beabc95323534ad"
+      url      "https://github.com/wildstuff/wild/releases/download/v0.5.0-rc.39/wild-0.5.0-rc.39-x86_64-unknown-linux-gnu.tar.gz"
+      sha256   "cd3baf555a65eb68ac7f229fe1d335d54a0cfec1df63d3323b3fe66d7154b688"
     end
     # ARM servers are a release target since 2026-08-11 and had no block
     # here, so `brew install` on an arm64 Linux box fell through to the
     # default url and unpacked the MACOS tarball — two Mach-O binaries with
     # no error until the first exec.
     on_arm do
-      url      "https://github.com/wildstuff/wild/releases/download/v0.5.0-rc.38/wild-0.5.0-rc.38-aarch64-unknown-linux-gnu.tar.gz"
-      sha256   "e41482943e5d65aa8fc5022692dcbfbdb47f65215288033b9c4ee1b1a6338ae0"
+      url      "https://github.com/wildstuff/wild/releases/download/v0.5.0-rc.39/wild-0.5.0-rc.39-aarch64-unknown-linux-gnu.tar.gz"
+      sha256   "e731a9ed6c0589d1295fc04048ad88af710472e2cf150f285058b68a408d42cb"
     end
   end
 
